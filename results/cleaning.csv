@@ -1,0 +1,10 @@
+Step,Rows
+Input,541909
+Missing customer,135080
+Missing invoice or date,0
+Outside full months,17661
+Cancellation,8548
+Invalid quantity,0
+Invalid price,40
+Duplicate line,4914
+Kept,375666
